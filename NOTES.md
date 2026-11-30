@@ -11,3 +11,9 @@
 [ERROR]   GrilleTarifaireTest.charge_la_grille_officielle_depuis_le_fichier_de_configuration:16 » IllegalState Configuration introuvable dans le classpath : /penalites.properties
 [INFO] 
 [ERROR] Tests run: 17, Failures: 3, Errors: 1, Skipped: 0
+
+# MED - 102
+
+les tests cherche un fichier inexistant penalites.properties alors que le fichier s'appelle Penalies.properties
+Linux utilise des \ au lieu des /
+Camille a changé le nom du fichier pour harmoniser le nommage des fichiers de configuration
