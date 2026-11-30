@@ -8,7 +8,7 @@ on:
 
 jobs:
   tests-unitaires:
-    runs-on: ???
+    runs-on: ubuntu-latest
     steps:
       # Le runner démarre vide : il faut d'abord y récupérer le code du dépôt
       - uses: actions/checkout@v7
