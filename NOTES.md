@@ -17,3 +17,12 @@
 les tests cherche un fichier inexistant penalites.properties alors que le fichier s'appelle Penalies.properties
 Linux utilise des \ au lieu des /
 Camille a changé le nom du fichier pour harmoniser le nommage des fichiers de configuration
+
+# MED - 103
+
+| L'emprunt a lieu le… | Date de retour calculée par le service | Date attendue par le test | Vert ou rouge ? |
+|---|---|---|---|
+| jeudi 26 novembre 2026 | 2026-12-22 | 2026-12-17 | rouge |
+| lundi 23 novembre 2026 | 2026-12-22 | 2026-12-14 | rouge |
+
+Les tests échouent les lundi
