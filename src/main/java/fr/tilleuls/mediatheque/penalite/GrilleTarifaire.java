@@ -18,7 +18,7 @@ import java.util.Properties;
  */
 public final class GrilleTarifaire {
 
-    private static final String FICHIER = "/penalites.properties";
+    private static final String FICHIER = "/Penalites.properties";
 
     private final Map<TypeDocument, BigDecimal> tarifsParJour;
     private final BigDecimal plafond;
