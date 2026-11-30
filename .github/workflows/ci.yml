@@ -62,4 +62,4 @@ jobs:
 
       # Enfin, lancer les tests intégrations
       - name: Tests d'intégrations
-        run: ./mvnw verify -B
+        run: ./mvnw verify -B -DskipUTs
