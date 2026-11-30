@@ -33,6 +33,12 @@ de 10 minutes, ouvrez les indices, un par un.
 L'IA est autorisée. En revanche, au débrief, vous devrez expliquer **la cause** de
 chaque problème avec vos propres mots, pas seulement la correction.
 
+> ⚠️ **Vous faites ce TP un lundi ?** Alors trois tests de `ServiceEmpruntTest`
+> (livre, BD, DVD) seront **rouges**, sur votre poste comme dans la CI. Ce n'est pas
+> votre installation : c'est le problème du ticket MED-103, qui se voit seulement le
+> lundi. Ne cherchez pas à le corriger tout de suite. Suivez les consignes
+> « Si c'est lundi » dans MED-101, MED-102 et MED-103.
+
 ## Avant de commencer (15 min)
 
 Choisissez **une** des trois options.
@@ -87,6 +93,18 @@ Le premier lancement télécharge Maven et les dépendances : comptez une à deu
 > Ces 3 tests *skipped* (ignorés) sont attendus sur votre poste. Ne passez pas à la
 > suite sans savoir **pourquoi** : c'est le deuxième critère ci-dessous, et vous en
 > aurez besoin dans MED-104.
+
+> **Si c'est lundi** : `test` donne `Tests run: 17, Failures: 3` dans
+> `ServiceEmpruntTest`. Notez-les, c'est votre « résultat exact ». `verify` s'arrête
+> sur ces mêmes échecs, avant d'arriver aux tests d'intégration. Pour les voir quand
+> même, lancez seulement les tests d'intégration :
+>
+> ```
+> .\mvnw.cmd verify -DskipUTs     # Windows (PowerShell)
+> ./mvnw verify -DskipUTs         # Linux, macOS, Git Bash, Codespaces
+> ```
+>
+> Vous devez obtenir `Tests run: 3, Failures: 0, Errors: 0, Skipped: 3`.
 
 **Critères d'acceptation**
 - Vous savez combien de tests unitaires sont lancés, et dans quelles classes.
@@ -210,6 +228,11 @@ La première exécution sera probablement rouge. C'est le but du ticket. Le code
 changé depuis tout à l'heure, et les tests étaient verts sur votre poste. Qu'est-ce qui
 est différent sur le runner ?
 
+> **Si c'est lundi** : les 3 tests de `ServiceEmpruntTest` sont rouges partout. Ne vous
+> en occupez pas ici. Cherchez les **autres** échecs, ceux que vous n'aviez pas sur
+> votre poste. Pour ce ticket, la CI est réussie quand il ne reste **que** ces 3 tests
+> rouges. Elle passera entièrement au vert avec MED-103, à faire juste après.
+
 <details>
 <summary>Indice 1</summary>
 
@@ -269,6 +292,9 @@ par relancer la CI « pour voir », et on ne fait plus confiance au rouge.
 
 Vous faites sans doute ce TP un autre jour : vos tests sont verts. Vous allez donc
 trouver le bug **en lisant le code**, pas en le voyant échouer.
+
+> **Si c'est lundi** : vous voyez le bug échouer en direct. Remplissez quand même le
+> tableau, puis vérifiez avec un jeudi : un test doit donner le même résultat tous les jours.
 
 Ouvrez `ServiceEmprunt.java` et `ServiceEmpruntTest.java`, puis complétez ce tableau
 pour un **livre** (durée d'emprunt : 21 jours) :
